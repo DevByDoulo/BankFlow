@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "540756822417",
+    "project_id": "bankflow-98fb9",
+    "storage_bucket": "bankflow-98fb9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:540756822417:android:b501a8399838dc0eeeb230",
+        "android_client_info": {
+          "package_name": "com.doulo.bankflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCI7rkWOQFw4yuYLo8pu-Hyk8o5a3kd8Ps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
